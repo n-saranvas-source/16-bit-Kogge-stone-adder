@@ -1,0 +1,14 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../KSA16bit.srcs/sources_1/new/buff.v" \
+"../../../../KSA16bit.srcs/sources_1/new/carry.v" \
+"../../../../KSA16bit.srcs/sources_1/new/carrygen.v" \
+"../../../../KSA16bit.srcs/sources_1/new/ksa.v" \
+"../../../../KSA16bit.srcs/sources_1/new/sum.v" \
+"../../../../KSA16bit.srcs/sim_1/new/tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
